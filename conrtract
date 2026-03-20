@@ -1,0 +1,181 @@
+# 💼 Freelancer Payment Portal (Web3 + Soroban)
+
+## 📌 Project Description
+
+Freelancer Payment Portal is a decentralized Web3 application built on Stellar using Soroban smart contracts. It enables secure, trustless payments between clients and freelancers using an escrow system, combined with a modern frontend and wallet integration.
+
+---
+
+## 🚀 What it does
+
+This platform removes payment trust issues in freelancing:
+
+1. Client connects wallet (Freighter)
+2. Client deposits funds into smart contract
+3. Funds are locked securely on blockchain
+4. Client approves payment after work completion
+5. Freelancer withdraws funds directly to wallet
+
+---
+
+## ✨ Features
+
+* 🔐 **Escrow Smart Contract** – Secure on-chain fund locking
+* 👛 **Freighter Wallet Integration** – Easy login & transactions
+* 💸 **Decentralized Payments** – No intermediaries
+* ⚡ **Real-time Interaction** – Frontend connected to blockchain
+* 🧾 **Transparent Workflow** – Track payments on-chain
+* 🎯 **User-Friendly UI** – Simple and intuitive interface
+
+---
+
+## 🖥️ Frontend Features
+
+* Connect / Disconnect Wallet
+* Deposit Payment UI
+* Approve Payment Button
+* Withdraw Funds Option
+* Payment Status Display
+
+---
+
+## 🛠 Tech Stack
+
+### 🔗 Blockchain
+
+* Stellar Soroban Smart Contracts
+* Rust
+
+### 🌐 Frontend
+
+* HTML / CSS / JavaScript *(or React if used)*
+* Freighter Wallet API
+
+### ⚙️ Tools
+
+* Stellar CLI (Soroban CLI)
+* VS Code
+
+---
+
+## 📂 Project Structure
+
+```id="r9ww1u"
+freelancer-payment-portal/
+│── contract/
+│   └── src/lib.rs
+│── frontend/
+│   ├── index.html
+│   ├── app.js
+│   └── style.css
+│── Cargo.toml
+│── README.md
+```
+
+---
+
+## ⚙️ How to Run
+
+### 1️⃣ Clone Repository
+
+```id="8htlj2"
+git clone https://github.com/your-username/freelancer-payment-portal.git
+cd freelancer-payment-portal
+```
+
+---
+
+### 2️⃣ Run Smart Contract
+
+```id="f15qgh"
+cargo build --target wasm32-unknown-unknown --release
+```
+
+---
+
+### 3️⃣ Deploy Contract
+
+```id="5rjrfy"
+soroban contract deploy \
+--wasm target/wasm32-unknown-unknown/release/freelancer_payment_portal.wasm \
+--source-account alice \
+--network testnet \
+--alias freelancer_portal
+```
+
+---
+
+### 4️⃣ Run Frontend
+
+Open `index.html` in browser
+OR (if using React):
+
+```id="krh6fa"
+npm install
+npm start
+```
+
+---
+
+## 👛 Wallet Integration
+
+This project uses **Freighter Wallet** for:
+
+* Secure authentication
+* Transaction signing
+* Sending & receiving payments
+
+👉 Install Freighter: https://freighter.app/
+
+---
+
+## 🔗 Deployed Smart Contract
+
+👉 *Add your deployed contract link here*
+
+Example:
+
+```id="86c9kw"
+https://stellar.expert/explorer/testnet/contract/XXXXXXXX
+```
+
+---
+
+## 🌍 Use Cases
+
+* Freelance marketplaces (Upwork-like Web3 platform)
+* Gig economy apps
+* Remote developer payments
+* Smart contract-based hiring platforms
+
+---
+
+## 🔮 Future Scope
+
+* 💰 Support for XLM / USDC payments
+* ⏳ Milestone-based escrow payments
+* ⚖️ Dispute resolution system
+* 📱 Mobile-friendly UI
+* 🤖 AI-based freelancer rating system
+
+---
+
+## 🤝 Contribution
+
+Contributions are welcome! Feel free to:
+
+* Improve UI/UX
+* Add new features
+* Optimize smart contract
+
+---
+
+## 📜 License
+
+MIT License
+
+---
+
+## ⭐ Show Your Support
+
+If you like this project, give it a ⭐ on GitHub and share it 🚀
